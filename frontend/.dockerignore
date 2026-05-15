@@ -1,0 +1,13 @@
+node_modules
+dist
+build
+.env
+.env.local
+.DS_Store
+*.log
+.git
+.gitignore
+README.md
+.eslintrc.json
+vite.config.ts
+tsconfig.node.json

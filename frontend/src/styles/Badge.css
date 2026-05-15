@@ -1,0 +1,76 @@
+.badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  margin: 2px;
+}
+
+.badge.clickable {
+  cursor: pointer;
+}
+
+.badge.clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.badge-default {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.badge-tag {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  border: 1px solid #90caf9;
+}
+
+.badge-tag.clickable:hover {
+  background-color: #1976d2;
+  color: white;
+}
+
+.badge-sentiment {
+  font-weight: 600;
+}
+
+.badge-sentiment.positive {
+  background-color: #4caf50;
+}
+
+.badge-sentiment.negative {
+  background-color: #f44336;
+}
+
+.badge-sentiment.neutral {
+  background-color: #9e9e9e;
+}
+
+.badge-sentiment.mixed {
+  background-color: #ff9800;
+}
+
+.badge-priority {
+  color: white;
+  font-weight: 600;
+}
+
+.badge-priority.low {
+  background-color: #81c784;
+}
+
+.badge-priority.medium {
+  background-color: #ffb74d;
+}
+
+.badge-priority.high {
+  background-color: #e57373;
+}
+
+.badge-priority.critical {
+  background-color: #ef5350;
+}

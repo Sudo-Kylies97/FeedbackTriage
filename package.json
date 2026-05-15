@@ -1,0 +1,25 @@
+{
+  "name": "feedback-triage",
+  "version": "1.0.0",
+  "description": "AI-powered feedback triage platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend run test",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint",
+    "type-check": "npm --prefix backend run type-check && npm --prefix frontend run type-check",
+    "db:migrate": "npm --prefix backend run db:migrate"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
